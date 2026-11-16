@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../estilo.css?v=20261023a">
+<link rel="stylesheet" href="../estilo.css?v=20261112c">
 <script>document.documentElement.classList.remove("sin-js")</script>
 </head>
 <body>
@@ -101,6 +101,13 @@
 </div>
 
 <a class="saltar" href="#contenido">Skip to content</a>
+
+<!-- La barra de paises del PDF del 12-nov. Dice donde se opera, que es lo
+     primero que pregunta quien entra. Son los ocho del PDF, literales. -->
+<div class="paises" aria-label="Dónde operamos">
+  <span>Venezuela</span><span>Colombia</span><span>Mexico</span><span>U.S.</span>
+  <span>Europe</span><span>Turkey</span><span>China</span><span>Singapore</span>
+</div>
 
 <header class="cabecera">
   <a class="marca" href="index.html" aria-label="Cordenza Intelligence, home">
@@ -179,7 +186,17 @@
   </h2>
   <span class="pr-regla" aria-hidden="true"></span>
   <div class="pr-cuerpo">
-    <p>Its business and industrial activity needs a modern infrastructure to coordinate requests, supply, information and execution with greater speed, confidence and clarity.</p>
+    <p>Rehabilitar plantas, reactivar campos y ejecutar proyectos empieza por comprar
+       bien. Venimos del comercio y convertimos esa complejidad en una operación
+       ordenada.</p>
+  </div>
+
+  <!-- La cifra del PDF, con su fuente al lado. No sale de nuestra base y por
+       eso la fuente va pegada al numero y no en un pie lejano. -->
+  <div class="barriles">
+    <p class="ba-n">303.701</p>
+    <p class="ba-q">millones de barriles de reservas probadas de crudo: las mayores del mundo.</p>
+    <p class="ba-f">Fuente: OPEP · Annual Statistical Bulletin 2026 · cierre 2025</p>
   </div>
   </div>
 
@@ -187,22 +204,27 @@
     <li class="ac-cel">
       <span class="ac-n">01</span>
       <h3>Processes off the record</h3>
-      <p>Requests, quotes, documents and decisions move between files, emails, calls and conversations that never share a complete picture.</p>
+      <p>Correos, llamadas y mensajes sin registro.</p>
     </li>
     <li class="ac-cel">
       <span class="ac-n">02</span>
-      <h3>Information that is hard to compare</h3>
-      <p>Every supplier presents a different scope, currency, terms, lead time and cost. Price on its own rarely represents the whole operation.</p>
+      <h3>Ofertas difíciles de comparar</h3>
+      <p>Cada proveedor cotiza sobre una base distinta.</p>
     </li>
     <li class="ac-cel">
       <span class="ac-n">03</span>
-      <h3>Commercial capacity scattered</h3>
-      <p>There are buyers, manufacturers, distributors, contractors and operators with real capacity, but finding and coordinating them takes relationships and market knowledge.</p>
+      <h3>Costos sin desglose</h3>
+      <p>Precios finales sin detalle. Cordenza muestra cada componente del costo.</p>
     </li>
     <li class="ac-cel">
       <span class="ac-n">04</span>
+      <h3>Commercial capacity scattered</h3>
+      <p>Logística, seguros y pagos, cada uno por su lado.</p>
+    </li>
+    <li class="ac-cel">
+      <span class="ac-n">05</span>
       <h3>Execution that demands follow-through</h3>
-      <p>Checking specifications, negotiating documentation and coordinating contracting requires constant commercial and operational attention.</p>
+      <p>Después de la orden, alguien tiene que perseguirla.</p>
     </li>
   </ol>
 </section>
@@ -294,6 +316,79 @@
   <a class="boton boton-claro" href="proveedores.html">See the suppliers page</a>
 </section>
 
+<!-- ═══ ECOSISTEMA OPERATIVO · los siete aliados del PDF del 12-nov ═══
+     Los logotipos salen del propio PDF: no habia ninguno en el repositorio
+     y el PDF no los trae como archivos --cada pagina es UNA imagen JPEG de
+     2880x4074--. Se renderizo a 200 ppi, se recortaron los siete y se les
+     quito el fondo por luminancia para que no salgan como cajas sobre el
+     bloque oscuro. Si aparecen los originales, se cambian. -->
+<section class="ac-sec eco" id="aliados">
+  <p class="ac-et">Nuestros aliados</p>
+  <h2 class="ac-h2">Ecosistema operativo</h2>
+  <p class="ac-bajada">Cordenza estructura el requerimiento y coordina el proceso. Aliados
+     especializados cubren abastecimiento, logística, pagos y seguros, con alcances, costos
+     y responsabilidades definidos.</p>
+
+  <div class="eco-asia">
+    <div class="eco-logos">
+      <img src="../medios/aliados/nms.png" alt="NMS Technology Limited" width="216" height="32" loading="lazy">
+      <img src="../medios/aliados/silver.png" alt="Silver Success" width="109" height="67" loading="lazy">
+      <img src="../medios/aliados/vanbo.png" alt="VANBO" width="186" height="32" loading="lazy">
+      <img src="../medios/aliados/weissglanz.png" alt="Weissglanz" width="213" height="27" loading="lazy">
+    </div>
+    <p class="ac-et eco-c">Red Asia</p>
+    <p class="eco-b">Red empresarial con coordinación en Hong Kong. Identifica fabricantes y
+       proveedores, gestiona cotizaciones y coordina la verificación técnica, el control de
+       calidad y el suministro desde origen.</p>
+    <ul class="eco-cuatro">
+      <li><h3>Fabricantes y cotizaciones</h3><p>Disponibilidad, capacidad, mínimos y plazos.</p></li>
+      <li><h3>Verificación técnica</h3><p>Fichas, certificados, equivalencias y muestras.</p></li>
+      <li><h3>Control de calidad</h3><p>Inspecciones y auditorías de fábrica.</p></li>
+      <li><h3>Exportación y posventa</h3><p>Embalaje, documentos, garantías y repuestos.</p></li>
+    </ul>
+  </div>
+
+  <div class="eco-tres">
+    <article>
+      <img src="../medios/aliados/fernergy.png" alt="Fernergy" width="208" height="42" loading="lazy">
+      <p class="ac-et">Logística integrada</p>
+      <p class="eco-b">Coordina la logística nacional e internacional, la nacionalización y la
+         entrega de cada operación.</p>
+      <ul>
+        <li>Alternativas de transporte con varias navieras y operadores</li>
+        <li>Carga internacional y logística de proyectos</li>
+        <li>Documentación y nacionalización</li>
+        <li>Entrega en Venezuela, incluidos destinos industriales como Bolívar</li>
+      </ul>
+    </article>
+    <article>
+      <img src="../medios/aliados/gtrade.png" alt="Gtrade" width="178" height="56" loading="lazy">
+      <p class="ac-et">Pagos y cuentas</p>
+      <p class="eco-b">Facilita pagos y cobros internacionales, conversión de divisas y acceso
+         a cuentas mediante su red de bancos y socios regulados.</p>
+      <ul>
+        <li>Pagos a proveedores en China (USD y CNY) y EE. UU. (ACH y Wire)</li>
+        <li>SWIFT desde Hong Kong y Singapur, con opción de liquidación el mismo día y rastreo</li>
+        <li>Cambio de divisas y pagos locales en 8 monedas</li>
+        <li>Cuentas virtuales para cobrar en 4 monedas: USD, EUR, GBP y MXN</li>
+      </ul>
+      <p class="eco-n">Sujeto al servicio, el corredor y la aprobación correspondiente.</p>
+    </article>
+    <article>
+      <img src="../medios/aliados/lafe.png" alt="LaFe Seguros" width="145" height="68" loading="lazy">
+      <p class="ac-et">Seguros y fianzas</p>
+      <p class="eco-b">Estructura las coberturas, coordina la emisión de pólizas y gestiona los
+         riesgos de cada operación.</p>
+      <ul>
+        <li>Evaluación de riesgos y programa de seguros por operación</li>
+        <li>Transporte, carga, equipos y responsabilidad civil</li>
+        <li>Fianzas y garantías contractuales, según disponibilidad</li>
+        <li>Acompañamiento en siniestros y reclamaciones</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
 <!-- LA RED · globo de puntos girando, al estilo del hero de
      weevolveit.com. La tierra son 3.710 puntos sacados de mundo.json,
      el mismo archivo que usa el mapa de la aplicacion. Las plazas y los
@@ -330,8 +425,8 @@
      otro. El contenido y las escenas son los mismos de antes. -->
 <section id="como" class="como">
   <div class="como-cab">
-    <p class="ojo">How it works</p>
-    <h2>From your request to your plant, in eight steps you can see.</h2>
+    <p class="ojo">La línea del requerimiento</p>
+    <h2>Cada proveedor. Cada oferta. Cada número, con su fuente.</h2>
     <p class="como-bajada">None of them is a black box. At any of them you can ask where it stands, and the answer is a document, not a promise.</p>
   </div>
 
@@ -450,7 +545,7 @@
         <span class="eslabon-p" aria-hidden="true"></span>
         <article class="nodo-t">
           <span class="nodo-n">04</span>
-          <h3>We compare on one common basis</h3>
+          <h3>Comparamos en una base común</h3>
           <p>They arrive in different currencies, incoterms and formats, and are restructured into a single table. It is not only price and lead time that are compared: also technical compliance line by line and each supplier's delivery history.</p>
           <ul class="paso-marcas"><li>same basis</li><li>delivery history</li></ul>
         </article>
@@ -502,7 +597,7 @@
         <span class="eslabon-p" aria-hidden="true"></span>
         <article class="nodo-t">
           <span class="nodo-n">06</span>
-          <h3>We coordinate the samples</h3>
+          <h3>Coordinamos muestras</h3>
           <p>Once the table is approved, the samples are requested and chased until they arrive, with the estimated date always in view. Your plant approves them, not us, and that happens before the order.</p>
           <ul class="paso-marcas"><li>your plant approves</li><li>before the order</li></ul>
         </article>
@@ -560,7 +655,7 @@
         <span class="eslabon-p" aria-hidden="true"></span>
         <article class="nodo-t">
           <span class="nodo-n">08</span>
-          <h3>We check and record</h3>
+          <h3>Verificamos y registramos</h3>
           <p>The delivery documents are checked against the order. The price, the lead time, the supplier and the delivery basis are stored with their source. Next time you ask for something similar, the round does not start from zero.</p>
           <ul class="paso-marcas"><li>the second time is faster</li></ul>
         </article>
@@ -803,7 +898,7 @@
 </footer>
 
 <script src="../mundo-puntos.js" defer></script>
-<script src="../red-neuronal.js?v=20261023a" defer></script>
-<script src="../movimiento.js?v=20261023a" defer></script>
+<script src="../red-neuronal.js?v=20261112c" defer></script>
+<script src="../movimiento.js?v=20261112c" defer></script>
 </body>
 </html>

@@ -2668,3 +2668,97 @@ html.cargando body{overflow:hidden}
   .idi-panel{animation:none}
   .idi-flecha{transition:none}
 }
+
+/* ===================================================================
+   LO QUE TRAJO EL PDF DEL 12-NOV
+   -------------------------------------------------------------------
+   Tres bloques que no existian. Van con los tokens de ESTE diseño, no
+   con los del PDF: el encargo era el texto, no el aspecto. El primer
+   intento rehizo la portada entera y Alfredo lo paro --«no le estas
+   metiendo diseño, no? es solo el texto»--, asi que se revirtio.
+   =================================================================== */
+
+/* la barra de paises, encima de la cabecera */
+.paises{
+  display:flex; flex-wrap:wrap; justify-content:center;
+  gap:clamp(10px,2.2vw,26px);
+  padding:7px clamp(14px,4vw,32px);
+  background:var(--realce); border-bottom:1px solid var(--linea);
+  font:400 .6rem/1.4 var(--mono); letter-spacing:.17em;
+  text-transform:uppercase; color:var(--niebla);
+}
+
+/* la cifra de reservas, con la fuente PEGADA al numero: no sale de
+   nuestra base y un dato ajeno sin procedencia al lado es el fallo que
+   este sistema existe para impedir */
+.barriles{
+  display:grid; grid-template-columns:auto 1fr; gap:6px clamp(14px,3vw,30px);
+  align-items:baseline; margin-top:clamp(22px,3vw,34px);
+  padding-top:20px; border-top:1px solid var(--claro-linea);
+}
+.ba-n{margin:0; font:400 clamp(1.6rem,3.2vw,2.3rem)/1 var(--mono);
+      letter-spacing:.02em; color:var(--claro-tinta)}
+.ba-q{margin:0; font-size:.93rem; color:var(--claro-grafito); max-width:36ch}
+.ba-f{grid-column:1 / -1; margin:0; font:400 .6rem/1.5 var(--mono);
+      letter-spacing:.13em; text-transform:uppercase; color:var(--claro-tenue)}
+
+/* ── el ecosistema de aliados ─────────────────────────────────────
+   Los logotipos vienen recortados de un render del PDF y no son
+   vectoriales: se muestran a 34 px de alto, que es donde se ven
+   limpios, y no se escalan hacia arriba. */
+/* CENTRADO DE VERDAD, no solo el texto.
+   `.ac-h2` trae `max-width:22ch` y `.ac-bajada` su propia medida: con
+   `text-align:center` el texto se centra DENTRO de su caja, pero la caja
+   se queda pegada a la izquierda. Hace falta `margin-inline:auto` en cada
+   hijo que declare su propio ancho. Es el mismo fallo que ya me costo una
+   vez en octubre y esta anotado en `sitio/CLAUDE.md`. */
+.eco{text-align:center}
+.eco > .ac-et,
+.eco > .ac-h2,
+.eco > .ac-bajada{margin-inline:auto}
+.eco > .ac-h2{max-width:none}
+.eco .ac-bajada{max-width:64ch}
+.eco-asia{
+  margin-top:clamp(26px,3.4vw,40px); padding:clamp(22px,3vw,34px);
+  border:1px solid var(--linea); border-radius:4px; background:var(--realce);
+}
+.eco-logos{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(16px,2.6vw,30px);
+  align-items:center; justify-items:center; margin-bottom:22px;
+}
+.eco-logos img{max-height:34px; width:auto; max-width:100%; object-fit:contain}
+.eco-c{margin-bottom:8px}
+.eco-b{margin:0 auto; max-width:68ch; font-size:.89rem; color:var(--acero); line-height:1.6}
+.eco-cuatro{
+  list-style:none; display:grid; grid-template-columns:repeat(4,1fr);
+  gap:clamp(14px,2.2vw,26px); margin:26px 0 0; padding:22px 0 0;
+  border-top:1px solid var(--linea); text-align:start;
+}
+.eco-cuatro h3{margin:0 0 5px; font:500 .87rem/1.3 var(--disp); color:var(--blanco)}
+.eco-cuatro p{margin:0; font-size:.81rem; color:var(--acero); line-height:1.55}
+
+.eco-tres{
+  display:grid; grid-template-columns:repeat(3,1fr);
+  gap:clamp(14px,2.2vw,22px); margin-top:clamp(14px,2.2vw,22px);
+}
+.eco-tres article{
+  display:flex; flex-direction:column; align-items:center;
+  padding:clamp(20px,2.6vw,28px); border:1px solid var(--linea);
+  border-radius:4px; background:var(--realce);
+}
+.eco-tres img{max-height:32px; width:auto; max-width:70%; object-fit:contain; margin-bottom:15px}
+.eco-tres ul{list-style:none; margin:16px 0 0; padding:0; text-align:start; width:100%}
+.eco-tres li{
+  border-top:1px solid var(--linea); padding:10px 0;
+  font-size:.82rem; line-height:1.55; color:var(--tinta);
+}
+.eco-n{margin:12px 0 0; width:100%; text-align:start;
+       font-size:.74rem; color:var(--niebla)}
+
+@media (max-width:900px){
+  .eco-logos,.eco-cuatro,.eco-tres{grid-template-columns:repeat(2,1fr)}
+  .barriles{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .eco-logos,.eco-cuatro,.eco-tres{grid-template-columns:1fr}
+}
